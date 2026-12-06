@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    text-align: center;
+}
+
+.block {
+    background-color: white;
+    width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #357abd;
+}
+
+input {
+    padding: 6px;
+    width: 250px;
+}
+
+#message {
+    font-weight: bold;
+}
